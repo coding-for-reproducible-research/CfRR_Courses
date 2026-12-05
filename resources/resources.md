@@ -70,7 +70,7 @@ Please add new items under the relevant letter so this page stays easy to scan.
 
 ### M
 
-*(Add resources here.)*
+- [MatterSeek](https://www.yuyaomatterseek.net/) — In inverse design, a user enters target performance metrics and the platform proposes a new material system: its composition, crystal structure, processing route and expected performance.
 
 ### N
 
