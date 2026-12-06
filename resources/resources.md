@@ -101,6 +101,7 @@ Please add new items under the relevant letter so this page stays easy to scan.
 ### T
 
 - [Titanic Survival](https://michaelallen1966.github.io/titanic/front_page.html) - tutorials for machine learning classification in Python.
+- [Toronto bicycle parking: checking identifier joins](https://spreadsheettoapp.ai/case-studies/toronto-bike-parking-status#verify-asset-id-joins) — A reproducible open-data exercise with two dated CSV snapshots and a Python/SQLite script that checks whether matching row identifiers still refer to the same physical asset.
 
 ### U
 
