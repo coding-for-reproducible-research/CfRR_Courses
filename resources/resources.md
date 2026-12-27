@@ -33,6 +33,7 @@ Please add new items under the relevant letter so this page stays easy to scan.
 ### D
 
 - [DES RAP Book](https://pythonhealthdatascience.github.io/des_rap_book/) - step‑by‑step open book on building discrete‑event simulation (DES) models in Python and R as part of a reproducible analytical pipeline (RAP), with worked healthcare examples and template repositories. Although centred on DES as an example, there is lots of guidance that is broadly relevant (e.g., environments, version control, structuring research as a package, documentation, linting, github actions, code review, licensing, citation, sharing and archiving).
+- [Do tokenized stock quotes differ more on Sundays?](https://feel.cash/tokenized-stock-prices/methodology#weekend-study) - A short exercise on why the change in a median can have the opposite sign to the median of paired changes. Work through five pairs by hand, then reproduce the results for 198 pairs using a CSV and Python’s standard library.
 
 ### E
 
